@@ -1,3 +1,5 @@
+![Holy Melancholy](./banner.png)
+
 # Hey, I'm Irina. ✨
 
 ### Creatively technical.
